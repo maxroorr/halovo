@@ -1,0 +1,51 @@
+name: Real Windows Test
+on:
+  push:
+    paths: ['halovo.zip', '.github/workflows/test.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: real
+  cancel-in-progress: true
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        brain: [lite, smart]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.24.0
+      - name: Unpack
+        shell: pwsh
+        run: Expand-Archive halovo.zip src
+      - name: Build installer
+        shell: pwsh
+        run: src/ci/build.ps1
+      - name: Install
+        shell: pwsh
+        run: |
+          $f = Get-Item src/Halovo-Setup-*.exe
+          Start-Process $f -ArgumentList '/S' -Wait
+          Get-ChildItem "$env:LOCALAPPDATA/Programs/Halovo"
+      - name: Test
+        shell: pwsh
+        working-directory: src/ci
+        run: |
+          npm install --prefix .. --no-save --no-audit --no-fund playwright-core@1.56.1
+          node real.mjs ${{ matrix.brain }}
+          Get-Content results/${{ matrix.brain }}/report.md | Add-Content $env:GITHUB_STEP_SUMMARY
+      - name: Save results
+        if: always()
+        shell: bash
+        run: |
+          cd src/ci/results || exit 0
+          git init -q . && git config user.name halovo-test && git config user.email actions@github.com
+          git checkout -q -b results-${{ matrix.brain }} && git add -A && git commit -qm "Results ${{ matrix.brain }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" results-${{ matrix.brain }}
