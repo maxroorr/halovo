@@ -1,0 +1,270 @@
+[
+ {
+  "kind": "poster",
+  "prompt": "Poster for my burger restaurant \"Fire Bun\", zinger burger Rs 499",
+  "spec": {
+   "kind": "photo",
+   "theme": "forest",
+   "name": "fire_bun_poster",
+   "headline": "Taste the Zinger Fire",
+   "sub": "Smoky, spicy, and absolutely divine",
+   "badge": "",
+   "cta": "Order now"
+  },
+  "s": 16.905
+ },
+ {
+  "kind": "poster",
+  "prompt": "Poster for my perfume \"Amber Room\", 20% off this week",
+  "spec": {
+   "kind": "school",
+   "theme": "forest",
+   "name": "Amber Room",
+   "headline": "Escape Into Amber",
+   "sub": "20% off this week only",
+   "badge": "20% off this week only",
+   "cta": "Shop Now"
+  },
+  "s": 13.1
+ },
+ {
+  "kind": "poster",
+  "prompt": "Poster for my gym \"Iron House\", first month free",
+  "spec": {
+   "kind": "school",
+   "theme": "sky",
+   "name": "Iron House",
+   "headline": "Start Strong. Free Month",
+   "sub": "Join Iron House today and get your first month free.",
+   "badge": "",
+   "cta": "Sign Up Now"
+  },
+  "s": 12.717
+ },
+ {
+  "kind": "poster",
+  "prompt": "Poster for my coffee shop \"Slow Cup\", new cold coffee Rs 350",
+  "spec": {
+   "kind": "general",
+   "theme": "violet",
+   "name": "Slow Cup",
+   "headline": "Ice Cold. Slow Brew",
+   "sub": "Try our new cold coffee today.",
+   "badge": "",
+   "cta": "Order Now"
+  },
+  "s": 13.155
+ },
+ {
+  "kind": "poster",
+  "prompt": "Poster for my cake shop \"Sweet Moon\", birthday cakes from Rs 1,800",
+  "spec": {
+   "kind": "school",
+   "theme": "blush",
+   "name": "Sweet Moon",
+   "headline": "Birthday Cakes from Rs 1,800",
+   "sub": "Delicious birthday cakes from Rs 1,800",
+   "badge": "",
+   "cta": "Order Now"
+  },
+  "s": 13.721
+ },
+ {
+  "kind": "poster",
+  "prompt": "Poster for my school \"Bright Steps School\", admissions open",
+  "spec": {
+   "kind": "school",
+   "theme": "forest",
+   "name": "Bright Steps School",
+   "headline": "Start Your Bright Future",
+   "sub": "Admissions open for the new academic year.",
+   "badge": "",
+   "cta": "Visit us today."
+  },
+  "s": 13.161
+ },
+ {
+  "kind": "poster",
+  "prompt": "Poster for my dental clinic \"Smile Point\", free checkup on Friday",
+  "spec": {
+   "kind": "school",
+   "theme": "sun",
+   "name": "Smile Point",
+   "headline": "Free Friday Checkup",
+   "sub": "Come in for a free dental checkup this Friday.",
+   "badge": "",
+   "cta": "Visit us now"
+  },
+  "s": 15.44
+ },
+ {
+  "kind": "poster",
+  "prompt": "Poster for my computer shop \"City Computers\", laptops from Rs 45,000",
+  "spec": {
+   "kind": "school",
+   "theme": "sun",
+   "name": "City Computers",
+   "headline": "Laptops from Rs 45,000",
+   "sub": "Upgrade your tech today.",
+   "badge": "",
+   "cta": "Visit City Computers"
+  },
+  "s": 13.044
+ },
+ {
+  "kind": "site",
+  "prompt": "Website for my shoe shop in Dadu called Hamza Shoes, phone 0300 1234567. Running shoes Rs 3,500, leather sandals Rs 2,200, kids sneakers Rs 1,900, formal shoes Rs 4,800",
+  "spec": {
+   "kind": "shop",
+   "theme": "forest",
+   "name": "Hamza Shoes",
+   "headline": "Comfortable Footwear in Dadu",
+   "sub": "Your perfect step starts here.",
+   "cta": "Shop Now",
+   "about": "Welcome to Hamza Shoes, where every journey begins with comfort. Nestled in the heart of Dadu, we craft footwear designed for your daily adventures and special occasions. From the rugged trails to the boardroom, our collection ensures you walk with confidence and style.",
+   "items": [
+    {
+     "name": "Running Shoes",
+     "desc": "Lightweight and durable shoes built for speed.",
+     "price": "Rs 3,500"
+    },
+    {
+     "name": "Leather Sandals",
+     "desc": "Elegant open-toe designs perfect for warm days.",
+     "price": "Rs 2,200"
+    },
+    {
+     "name": "Kids Sneakers",
+     "desc": "Fun and safe footwear for growing little feet.",
+     "price": "Rs 1,900"
+    },
+    {
+     "name": "Formal Shoes",
+     "desc": "Polished classics for your most important moments.",
+     "price": "Rs 4,800"
+    }
+   ],
+   "phone": "0300 1234567",
+   "address": "",
+   "hours": ""
+  },
+  "s": 46.272
+ },
+ {
+  "kind": "site",
+  "prompt": "Website for my burger restaurant called Fire Bun, phone 0300 1234567. Zinger burger Rs 499, beef burger Rs 650, loaded fries Rs 350, cold drink Rs 120",
+  "spec": {
+   "kind": "general",
+   "theme": "blush",
+   "name": "Fire Bun",
+   "headline": "Grill Your Taste to Perfection",
+   "sub": "Taste the fire in every bite.",
+   "cta": "Order Now",
+   "about": "Welcome to Fire Bun, where the heat meets the heart. We craft bold, smoky burgers that sing on your palate. From our fiery zingers to our rich beef classics, every patty is a promise of flavor. Come hungry, leave full.",
+   "items": [
+    {
+     "name": "Zinger Burger",
+     "desc": "Spicy kick meets juicy perfection.",
+     "price": "Rs 499"
+    },
+    {
+     "name": "Beef Burger",
+     "desc": "Rich, savory, and absolutely delicious.",
+     "price": "Rs 650"
+    },
+    {
+     "name": "Loaded Fries",
+     "desc": "Crispy golden fries with a secret topping.",
+     "price": "Rs 350"
+    },
+    {
+     "name": "Cold Drink",
+     "desc": "Cool refreshment to finish your meal.",
+     "price": "Rs 120"
+    }
+   ],
+   "phone": "0300 1234567",
+   "address": "",
+   "hours": ""
+  },
+  "s": 52.38
+ },
+ {
+  "kind": "site",
+  "prompt": "Website for my dental clinic called Smile Point, phone 0300 1234567, open 5 pm to 9 pm",
+  "spec": {
+   "kind": "gym",
+   "theme": "coral",
+   "name": "Smile Point",
+   "headline": "Your Morning Smile Awaits",
+   "sub": "Professional dental care for your daily confidence.",
+   "cta": "Book Now",
+   "about": "At Smile Point, we believe a smile is the foundation of a bright day. Our team is dedicated to providing gentle, expert dental care that treats you with kindness and respect. Whether you need a routine check-up or specialized treatment, we are here to help you feel your absolute best.",
+   "items": [
+    {
+     "name": "General Check-ups",
+     "desc": "Comprehensive exams to keep your teeth healthy.",
+     "price": ""
+    },
+    {
+     "name": "Tooth Whitening",
+     "desc": "Safe and effective whitening for a brighter look.",
+     "price": ""
+    },
+    {
+     "name": "Preventive Care",
+     "desc": "Routine cleaning and brushing services.",
+     "price": ""
+    },
+    {
+     "name": "Specialized Treatments",
+     "desc": "Expert care tailored to your specific needs.",
+     "price": ""
+    }
+   ],
+   "phone": "0300 1234567",
+   "address": "",
+   "hours": "Open until 9 PM (Daily)"
+  },
+  "s": 27.431
+ },
+ {
+  "kind": "site",
+  "prompt": "Website for my coffee shop called Slow Cup, phone 0300 1234567. Cold coffee Rs 350, latte Rs 420, cappuccino Rs 400, brownie Rs 250",
+  "spec": {
+   "kind": "gym",
+   "theme": "coral",
+   "name": "Slow Cup",
+   "headline": "Warmth in Every Sip",
+   "sub": "Slow down and savor the moment.",
+   "cta": "Order Now",
+   "about": "Welcome to Slow Cup, where the rush fades and the aroma takes over. We believe coffee isn't just a drink; it's a ritual. Step in, take a deep breath of our roasted beans, and let us serve you a cup that feels like home.",
+   "items": [
+    {
+     "name": "Cold Coffee",
+     "desc": "Chilled and refreshing.",
+     "price": "Rs 350"
+    },
+    {
+     "name": "Latte",
+     "desc": "Rich espresso with steamed milk.",
+     "price": "Rs 420"
+    },
+    {
+     "name": "Cappuccino",
+     "desc": "Classic foam perfection.",
+     "price": "Rs 400"
+    },
+    {
+     "name": "Brownie",
+     "desc": "Warm, fudgy chocolate delight.",
+     "price": "Rs 250"
+    }
+   ],
+   "phone": "0300 1234567",
+   "address": "",
+   "hours": ""
+  },
+  "s": 38.743
+ }
+]

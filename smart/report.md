@@ -1,0 +1,12 @@
+poster 16.905 ok
+poster 13.1 ok
+poster 12.717 ok
+poster 13.155 ok
+poster 13.721 ok
+poster 13.161 ok
+poster 15.44 ok
+poster 13.044 ok
+site 46.272 ok
+site 52.38 ok
+site 27.431 ok
+site 38.743 ok
